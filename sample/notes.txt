@@ -1,0 +1,6 @@
+Machine Learning Basics
+Supervised learning uses labelled data. Examples are regression and classification.
+Unsupervised learning finds patterns in unlabelled data, for example clustering with K-Means.
+Overfitting happens when a model memorises training data and performs poorly on new data.
+It can be reduced with more data, regularisation, dropout or cross-validation.
+RAG (Retrieval-Augmented Generation) first retrieves relevant text, then an LLM writes an answer from it.
